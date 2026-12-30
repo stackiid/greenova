@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /greenova/
+
+Sitemap: https://stackiid.github.io/greenova/sitemap.xml
